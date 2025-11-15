@@ -94,4 +94,28 @@ Number of Workers: (e.g., 4 for four parallel downloads)
 
 The script will then create the session folder and begin downloading.
 
-Disclaimer: Please be responsible and respect copyright. Only download content that you have the right to, or that is in the public domain.
+Reporting Issues
+
+If you encounter a bug or have a feature request, please open an issue on GitHub. Please include steps to reproduce the bug and the full error message, if any.
+
+Contributing
+
+Contributions are welcome! If you'd like to improve the script, please follow these steps:
+
+Fork the repository.
+
+Create a new branch for your feature (git checkout -b feature/AmazingFeature).
+
+Commit your changes (git commit -m 'Add some AmazingFeature').
+
+Push to the branch (git push origin feature/AmazingFeature).
+
+Open a Pull Request.
+
+License
+
+This project is licensed under the MIT License - see the LICENSE file (you will need to create this) for details.
+
+Disclaimer
+
+Please be responsible and respect copyright. Only download content that you have the right to, or that is in the public domain.
